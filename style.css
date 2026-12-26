@@ -1,0 +1,15 @@
+body{
+    background-color: bisque;
+    text-align: center;
+    margin-top: auto;
+    padding-bottom: 20px;
+    text-decoration-color: black;
+}
+.light{
+    background-color: white;
+    text-decoration-color: black;
+}
+.dark{
+    background-color: black;
+    text-decoration-color: white;
+}
